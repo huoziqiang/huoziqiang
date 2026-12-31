@@ -12,9 +12,9 @@
   <a href="https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html">教师名录</a>
 </p>
 
-我在河北师范大学计算机科学系任教，2026 年博士毕业于天津大学通信工程专业。我主要研究图像修复、超分辨率重建和图像质量评价。
+我在河北师范大学计算机科学系任教，主要研究图像修复、超分辨率重建和图像质量评价。
 
-I teach in the Department of Computer Science at Hebei Normal University. I completed my doctorate in Communication Engineering at Tianjin University in 2026. My research focuses on image inpainting, super-resolution, and image quality assessment.
+I teach in the Department of Computer Science at Hebei Normal University. I work on image inpainting, super-resolution, and image quality assessment.
 
 ## 代表论文 · Selected Publications
 
