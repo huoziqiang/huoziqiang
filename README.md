@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/huoziqiang/huoziqiang/main/assets/elevation.svg" alt="霍紫强 · Ziqiang Huo — 河北师范大学 · Hebei Normal University" width="100%">
+  <a href="https://huoziqiang.github.io/"><img src="https://raw.githubusercontent.com/huoziqiang/huoziqiang/main/assets/elevation.svg" alt="霍紫强 · Ziqiang Huo — 河北师范大学 · Hebei Normal University" width="100%"></a>
 </p>
 
 <p align="center">
+  <a href="https://huoziqiang.github.io/"><strong>学术主页</strong></a> ·
   <a href="https://orcid.org/0000-0003-0326-7870">ORCID</a> ·
   <a href="https://dblp.org/pid/283/6553.html">DBLP</a> ·
   <a href="https://github.com/HEBNU-IntelliLab">HEBNU-IntelliLab</a> ·
