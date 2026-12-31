@@ -1,3 +1,5 @@
+<!-- academic:start -->
+
 <p align="center">
   <a href="https://huoziqiang.github.io/"><img src="https://raw.githubusercontent.com/huoziqiang/huoziqiang/main/assets/elevation.svg" alt="霍紫强 · Ziqiang Huo — 河北师范大学 · Hebei Normal University" width="100%"></a>
 </p>
@@ -41,3 +43,5 @@ I work on spatial interpolation and super-resolution of digital elevation models
 利用双极化合成孔径雷达（SAR）影像引导数字高程模型的 4 倍超分辨率重建。
 
 [模型实现](https://github.com/huoziqiang/TMRF-Net/blob/main/tmrf_net/model.py) · [训练配置](https://github.com/huoziqiang/TMRF-Net/blob/main/configs/tmrf_x4.json) · [训练与验证](https://github.com/huoziqiang/TMRF-Net/blob/main/train.py)
+
+<!-- academic:end -->
