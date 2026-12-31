@@ -12,9 +12,9 @@
   <a href="https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html">教师名录</a>
 </p>
 
-我在河北师范大学计算机科学系任教，主要研究图像修复、超分辨率重建和图像质量评价。
+霍紫强，博士，现任教于河北师范大学计算机与网络空间安全学院计算机科学系。
 
-I teach in the Department of Computer Science at Hebei Normal University. I work on image inpainting, super-resolution, and image quality assessment.
+Ziqiang Huo is a faculty member in the Department of Computer Science at Hebei Normal University.
 
 ## 代表论文 · Selected Publications
 
