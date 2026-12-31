@@ -12,9 +12,9 @@
   <a href="https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html">教师名录</a>
 </p>
 
-我在河北师范大学计算机科学系任教。我的研究方向是数字高程模型（DEM）的空间插值与超分辨率重建。
+我在河北师范大学计算机科学系任教。我主要研究遥感影像处理与地形重建。
 
-I teach in the Department of Computer Science at Hebei Normal University. My research focuses on spatial interpolation and super-resolution of digital elevation models (DEMs).
+I teach in the Department of Computer Science at Hebei Normal University. I study remote sensing and terrain reconstruction.
 
 ## 代表论文 · Selected Publications
 
@@ -40,7 +40,7 @@ I teach in the Department of Computer Science at Hebei Normal University. My res
 
 **[TMRF-Net](https://github.com/huoziqiang/TMRF-Net)**
 
-将双极化合成孔径雷达（SAR）影像与低分辨率高程数据融合，实现 DEM 的 4 倍超分辨率重建。仓库提供模型实现、训练配置和验证脚本。
+TMRF-Net 融合双极化合成孔径雷达（SAR）影像和低分辨率高程数据，利用地形特征实现 DEM 的 4 倍超分辨率重建。
 
 [模型实现](https://github.com/huoziqiang/TMRF-Net/blob/main/tmrf_net/model.py) · [训练配置](https://github.com/huoziqiang/TMRF-Net/blob/main/configs/tmrf_x4.json) · [训练与验证](https://github.com/huoziqiang/TMRF-Net/blob/main/train.py)
 
