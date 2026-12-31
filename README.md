@@ -30,11 +30,7 @@ I teach in the Department of Computer Science at Hebei Normal University. I stud
 **Ziqiang Huo**, Meng Xi, Jingyi He, Zhengjian Li, Jiabao Wen<br>
 *IEEE JSTARS* 18, 9593–9604 (2025)
 
-**[Spatial interpolation of global DEM using federated deep learning](https://doi.org/10.1038/s41598-024-72807-z)**<br>
-**Ziqiang Huo**<sup>†</sup>, Jiabao Wen<sup>†</sup>, Zhengjian Li, Desheng Chen, Meng Xi, Yang Li, Jiachen Yang<br>
-*Scientific Reports* 14, 22089 (2024)
-
-<sup>†</sup> 共同第一作者 · Equal contribution　 [全部论文](https://huoziqiang.github.io/#publications) · [BibTeX 引用](https://github.com/huoziqiang/huoziqiang/blob/main/publications.bib)
+[全部论文](https://huoziqiang.github.io/#publications) · [BibTeX 引用](https://github.com/huoziqiang/huoziqiang/blob/main/publications.bib)
 
 ## 研究代码 · Research Code
 
