@@ -12,9 +12,9 @@
   <a href="https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html">教师名录</a>
 </p>
 
-我是**霍紫强**，在[河北师范大学计算机与网络空间安全学院](https://it.hebtu.edu.cn/)计算机科学系任教。我的研究方向是**数字高程模型（DEM）的空间插值与超分辨率重建**，尤其关注如何结合稀疏的高程观测和遥感影像，恢复山脊、沟谷等地形细节。
+我在河北师范大学计算机科学系任教。我的研究方向是数字高程模型（DEM）的空间插值与超分辨率重建。
 
-I work on spatial interpolation and super-resolution of digital elevation models (DEMs) at Hebei Normal University. I use remote sensing imagery to reconstruct ridges and valleys from sparse elevation measurements.
+I teach in the Department of Computer Science at Hebei Normal University. My research focuses on spatial interpolation and super-resolution of digital elevation models (DEMs).
 
 ## 代表论文 · Selected Publications
 
@@ -34,13 +34,13 @@ I work on spatial interpolation and super-resolution of digital elevation models
 **Ziqiang Huo**<sup>†</sup>, Jiabao Wen<sup>†</sup>, Zhengjian Li, Desheng Chen, Meng Xi, Yang Li, Jiachen Yang<br>
 *Scientific Reports* 14, 22089 (2024)
 
-<sup>†</sup> 共同第一作者 · Equal contribution　 [BibTeX 引用](https://github.com/huoziqiang/huoziqiang/blob/main/publications.bib)
+<sup>†</sup> 共同第一作者 · Equal contribution　 [全部论文](https://huoziqiang.github.io/#publications) · [BibTeX 引用](https://github.com/huoziqiang/huoziqiang/blob/main/publications.bib)
 
 ## 研究代码 · Research Code
 
-**[TMRF-Net](https://github.com/huoziqiang/TMRF-Net)** · SAR-guided 4× DEM super-resolution
+**[TMRF-Net](https://github.com/huoziqiang/TMRF-Net)**
 
-利用双极化合成孔径雷达（SAR）影像引导数字高程模型的 4 倍超分辨率重建。
+将双极化合成孔径雷达（SAR）影像与低分辨率高程数据融合，实现 DEM 的 4 倍超分辨率重建。仓库提供模型实现、训练配置和验证脚本。
 
 [模型实现](https://github.com/huoziqiang/TMRF-Net/blob/main/tmrf_net/model.py) · [训练配置](https://github.com/huoziqiang/TMRF-Net/blob/main/configs/tmrf_x4.json) · [训练与验证](https://github.com/huoziqiang/TMRF-Net/blob/main/train.py)
 
