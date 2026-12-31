@@ -1,0 +1,41 @@
+name: Sync academic profile
+
+on:
+  schedule:
+    - cron: '17,47 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sync.yml'
+      - 'scripts/sync.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-academic-profile
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: main
+      - name: Read and validate the academic site
+        run: python3 scripts/sync.py
+      - name: Publish changes to the personal profile
+        run: |
+          git add -- README.md publications.bib
+          if git diff --cached --quiet; then
+            echo "Profile is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Sync academic profile and bibliography from GitHub Pages"
+          git push origin HEAD:main
