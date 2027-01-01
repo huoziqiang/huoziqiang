@@ -1,22 +1,21 @@
 <!-- academic:start -->
 
 <p align="center">
-  <a href="https://huoziqiang.github.io/"><img src="https://raw.githubusercontent.com/huoziqiang/huoziqiang/main/assets/elevation.svg" alt="霍紫强 · Ziqiang Huo — 河北师范大学 · Hebei Normal University" width="100%"></a>
+  <a href="https://huoziqiang.github.io/"><img src="https://raw.githubusercontent.com/huoziqiang/huoziqiang/main/assets/elevation.svg" alt="Ziqiang Huo (霍紫强) — Hebei Normal University · 河北师范大学" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://huoziqiang.github.io/"><strong>学术主页</strong></a> ·
+  <a href="https://huoziqiang.github.io/"><strong>Academic Website</strong></a> ·
   <a href="https://orcid.org/0000-0003-0326-7870">ORCID</a> ·
   <a href="https://dblp.org/pid/283/6553.html">DBLP</a> ·
   <a href="https://github.com/HEBNU-IntelliLab">HEBNU-IntelliLab</a> ·
-  <a href="https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html">教师名录</a>
+  <a href="https://it.hebtu.edu.cn/a/shiziduiwu/jsml/index.html">Faculty Directory</a> ·
+  <a href="https://huoziqiang.github.io/zh/" lang="zh-CN">中文主页</a>
 </p>
-
-霍紫强，博士，现任教于河北师范大学计算机与网络空间安全学院计算机科学系。
 
 Ziqiang Huo is a faculty member in the Department of Computer Science at Hebei Normal University.
 
-## 代表论文 · Selected Publications
+## Selected Publications
 
 **[Spatial Interpolation of DEM With Stochastic Differential Equations-Based Diffusion Model](https://doi.org/10.1109/JSTARS.2026.3680214)**<br>
 **Ziqiang Huo**, Zhengjian Li, Desheng Chen, Meng Xi, Jingyi He, Jiabao Wen, Jiachen Yang<br>
@@ -30,14 +29,14 @@ Ziqiang Huo is a faculty member in the Department of Computer Science at Hebei N
 **Ziqiang Huo**, Meng Xi, Jingyi He, Zhengjian Li, Jiabao Wen<br>
 *IEEE JSTARS* 18, 9593–9604 (2025)
 
-[全部论文](https://huoziqiang.github.io/#publications) · [BibTeX 引用](https://github.com/huoziqiang/huoziqiang/blob/main/publications.bib)
+[Publications and figures](https://huoziqiang.github.io/#publications) · [BibTeX](https://github.com/huoziqiang/huoziqiang/blob/main/publications.bib)
 
-## 研究代码 · Research Code
+## Open-Source Projects
 
 **[TMRF-Net](https://github.com/huoziqiang/TMRF-Net)**
 
-TMRF-Net 融合双极化合成孔径雷达（SAR）影像和低分辨率高程数据，利用地形特征实现 DEM 的 4 倍超分辨率重建。
+TMRF-Net uses terrain features and dual-polarization synthetic aperture radar (SAR) imagery to reconstruct a DEM at four times the input resolution.
 
-[模型实现](https://github.com/huoziqiang/TMRF-Net/blob/main/tmrf_net/model.py) · [训练配置](https://github.com/huoziqiang/TMRF-Net/blob/main/configs/tmrf_x4.json) · [训练与验证](https://github.com/huoziqiang/TMRF-Net/blob/main/train.py)
+[Model](https://github.com/huoziqiang/TMRF-Net/blob/main/tmrf_net/model.py) · [Configuration](https://github.com/huoziqiang/TMRF-Net/blob/main/configs/tmrf_x4.json) · [Training &amp; validation](https://github.com/huoziqiang/TMRF-Net/blob/main/train.py)
 
 <!-- academic:end -->
